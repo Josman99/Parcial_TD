@@ -1,0 +1,45 @@
+// MONGO
+
+
+_id
+69168957d57de27b9093fdf5
+idUsuario
+"1"
+nombre
+"joshua"
+clave
+"123456"
+
+// POSTGRES
+
+CREATE TABLE producto (
+    idproducto SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,
+    precio NUMERIC(10,2) NOT NULL
+);
+
+
+INSERT INTO producto (nombre, precio) VALUES
+('Laptop Lenovo', 3500),
+('Mouse Inalámbrico', 45.9),
+('Teclado Mecánico', 210.5),
+('Monitor 24 pulgadas', 780),
+('Disco SSD 500GB', 260);
+
+
+// MySQL
+
+CREATE TABLE operacion (
+    idOperacion INT NOT NULL AUTO_INCREMENT,
+    idCliente INT NOT NULL,
+    tipoOperacion VARCHAR(100) NOT NULL,
+    total DECIMAL(10,2) NOT NULL,
+    PRIMARY KEY (idOperacion)
+);
+
+INSERT INTO operacion (idCliente, tipoOperacion, total) VALUES
+(1, 'Compra', 150.75),
+(2, 'Venta', 300.00),
+(3, 'Servicio', 50.50),
+(4, 'Transferencia', 1000.00),
+(5, 'Pago', 250.00);
